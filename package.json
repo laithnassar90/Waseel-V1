@@ -1,6 +1,6 @@
 {
   "name": "yargs-parser",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "description": "the mighty option parser used by yargs",
   "main": "index.js",
   "scripts": {
@@ -27,11 +27,11 @@
   "license": "ISC",
   "devDependencies": {
     "chai": "^3.5.0",
-    "coveralls": "^2.11.8",
-    "mocha": "^2.4.5",
+    "coveralls": "^3.1.1",
+    "mocha": "^11.7.1",
     "nyc": "^7.0.0",
-    "standard": "^7.1.0",
-    "standard-version": "^2.1.2"
+    "standard": "^17.1.2",
+    "standard-version": "^9.5.0"
   },
   "dependencies": {
     "camelcase": "^3.0.0",
